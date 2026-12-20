@@ -1,0 +1,183 @@
+/* 平板采用紧凑导航，小屏手机改为固定底栏。 */
+@media (min-width:761px) and (max-width:1040px) {
+  :root { --nav:164px; --pad:17px; --gap:14px }
+  .brand { font-size:16px; gap:6px; letter-spacing:0 }
+  .brand svg { width:38px }
+  .sidebar nav a { padding:10px 12px; gap:12px }
+  .home-grid { grid-template-columns:1.15fr 1fr; min-height:348px }
+  .progress-body { gap:5% }
+  .progress-body dl { width:52%; padding-left:5% }
+  .progress-body dd { font-size:17px }
+  .hero .desk { width:65%; mask-image:linear-gradient(to right,transparent,#000 23%) }
+  .compact { font-size:16px }
+  .compact li { gap:9px }
+  .compact .row-time { font-size:14px }
+  .tabs button { padding:8px 10px }
+  .settings-grid { grid-template-columns:1fr }
+  .focus-grid { grid-template-columns:1.1fr 1fr }
+  .simple-rows li { gap:8px }
+  .metrics svg { width:18px }
+}
+@media (min-width:761px) and (max-width:880px) {
+  :root { --nav:96px }
+  .brand { font-size:0 }
+  .brand svg { width:49px }
+  .sidebar nav a { flex-direction:column; gap:5px; font-size:14px }
+  .sidebar nav a > svg { width:23px; height:23px }
+  .hero { height:235px }
+  .sidebar .books { display:none }
+}
+@media (max-width:760px) {
+  :root { --nav:0px; --pad:18px; --gap:14px; --radius:17px }
+  .workspace { padding-bottom:calc(73px + env(safe-area-inset-bottom)) }
+  .sidebar { position:static; display:block; width:100%; padding:12px var(--gap) 0; background:none; border:0 }
+  .brand { width:max-content; gap:8px; font-size:19px }
+  .brand svg { width:39px }
+  .books { display:none }
+  .sidebar nav { position:fixed; bottom:0; left:0; right:0; z-index:6; margin:0; background:var(--paper);
+    padding:6px 4px calc(6px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); display:flex; gap:1px }
+  .sidebar nav a { flex:1; flex-direction:column; font-size:12px; padding:7px 0; gap:4px; border-radius:12px }
+  .sidebar nav a > svg { width:22px; height:22px }
+  .timer-chip { top:-10px; right:auto; padding:1px 6px; font-size:10px }
+  .site-footer { font-size:12px; min-height:44px; padding:0 }
+  .site-footer .ok { width:17px; height:17px }
+  .hero { height:clamp(190px,39vw,265px); border-radius:var(--radius) }
+  .hero .desk { width:75%; left:40%; mask-image:linear-gradient(to right,transparent,#000 39%) }
+  .hero-content { padding-left:5% }
+  .hero-date { gap:7px; font-size:14px }
+  .hero h1 { font-size:clamp(28px,6vw,36px); margin:10px 0 4px }
+  .hero p { font-size:14px; text-shadow:0 1px 2px var(--paper) }
+  .hero-button { min-height:37px; font-size:15px; margin-top:15px; padding:0 18px }
+  .home-grid, .focus-grid, .settings-grid { grid-template-columns:1fr }
+  .home-side { grid-template-rows:auto auto }
+  .today-panel h2, .progress-panel h2, .exam-title { font-size:20px }
+  .compact li { min-height:53px; gap:10px }
+  .compact .row-time { font-size:14px }
+  .compact .task-title { font-size:16px }
+  .compact .circle-check { width:23px; height:23px }
+  .progress-panel, .exam-panel { padding:17px var(--pad) }
+  .progress-panel .ring { max-width:128px }
+  .progress-body { padding:12px 0 0; gap:6% }
+  .progress-body dl { padding-left:7%; width:52% }
+  .progress-body dl > div + div { margin-top:8px; padding-top:8px }
+  .exam-panel { min-height:143px }
+  .exam-edit { opacity:.75 }
+  .exam-count strong { font-size:43px }
+  .page-head { padding-top:4px; flex-wrap:wrap; gap:11px }
+  .page-head h1 { font-size:25px }
+  .page-head p { font-size:14px; margin-top:4px }
+  .page-head button.primary { font-size:15px; min-height:40px }
+  .toolbar { gap:14px; flex-direction:column-reverse; align-items:stretch }
+  .tabs { width:100% }
+  .tabs button { font-size:14px; padding:7px; flex:1 }
+  .filters { gap:8px }
+  .filters select { padding:0 8px }
+  .search { flex:1; min-width:0 }
+  .task-summary { font-size:13px; padding:16px 0 9px }
+  .tasks:not(.compact) li { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:9px 11px; padding:16px 0 9px }
+  .tasks:not(.compact) .circle-check { align-self:start; margin-top:2px }
+  .tasks:not(.compact) .task-main { grid-column:2/4 }
+  .tasks:not(.compact) .row-time { grid-column:2; text-align:left; flex-direction:row; flex-wrap:wrap; gap:4px; align-items:center; font-size:13px }
+  .tools { min-width:100px; gap:2px }
+  .tools .icon-btn { width:33px }
+  .timer-panel { gap:21px; padding-block:22px }
+  .timer-panel .ring { max-width:270px }
+  .timer-panel .ring-content { font-size:clamp(42px,11vw,60px) }
+  .timer-actions button { min-width:94px }
+  .study-scene { display:none }
+  .week-select { flex-wrap:wrap; font-size:14px; gap:2px }
+  .metrics { gap:8px }
+  .metrics .card { padding:13px 10px; border-radius:13px }
+  .metrics span { font-size:13px; gap:5px }
+  .metrics svg { width:15px }
+  .metrics strong { display:block; font-size:18px }
+  .metrics small { display:block; font-size:12px }
+  .chart-panel { padding:16px 12px }
+  .chart button { font-size:13px }
+  .chart .bar { width:23px }
+  .x-label small { font-size:11px }
+  .simple-rows li { gap:8px; font-size:15px }
+  .simple-rows li > span { font-size:13px }
+  .records .simple-rows li > svg { display:none }
+  .choices { gap:6px }
+  .choices button { flex:1; padding:10px 5px; font-size:14px; gap:5px }
+  .storage-actions { gap:9px }
+  .storage-actions button { padding:0 11px; font-size:14px; flex:1 1 42% }
+  .toast { bottom:calc(85px + env(safe-area-inset-bottom)); font-size:14px; padding:10px 14px }
+  .toast-enter-from, .toast-leave-to { bottom:70px }
+  .dialog-head { margin-bottom:14px }
+  dialog { padding:20px; border-radius:17px }
+  dialog .actions button { padding:0 13px; min-height:42px; font-size:15px }
+  dialog .actions .push-left { padding:0 }
+}
+@media (max-width:420px) {
+  .toolbar .tabs button { padding:8px 3px; font-size:13px }
+  .toolbar .tabs { gap:0; padding:3px }
+  .toolbar .tabs button:first-child, .toolbar .tabs button:nth-child(2) { flex:.8 }
+  .hero .desk { left:43%; width:83% }
+  .hero p { font-size:13px }
+  .choices button { font-size:13px; gap:4px; padding-inline:1px }
+  .choices svg, .swatch { width:17px; height:17px }
+  .storage-actions button { padding:0 5px; gap:4px }
+  .form-row { gap:10px }
+  .form-row input:not([hidden]) { padding:0 5px }
+  .week-select { font-size:13px }
+}
+@media (max-width:359px) {
+  :root { --gap:10px; --pad:13px }
+  .metrics svg, .choices svg, .settings-grid h2 svg { display:none }
+  .metrics .card { padding-inline:7px }
+  .metrics strong { font-size:16px }
+  .actions { gap:6px }
+  .actions button { padding-inline:9px }
+  .form-row { grid-template-columns:1fr }
+  .chart button { font-size:12px }
+  .chart-panel p { font-size:13px }
+  .hero p { font-size:12px }
+}
+@media (min-width:540px) and (max-width:760px) {
+  .home-side { grid-template-columns:1fr 1fr; grid-template-rows:auto }
+  .progress-body dl { padding-left:5% }
+  .progress-body dd { font-size:17px }
+  .exam-panel .hills { width:65% }
+}
+@media (min-width:1041px) and (max-height:740px) {
+  :root { --gap:15px; --pad:19px }
+  .hero { height:clamp(208px,35vh,253px) }
+  .hero h1 { font-size:41px; margin-top:8px }
+  .hero-button { margin-top:14px; font-size:18px; min-height:42px }
+  .hero-date, .hero p { font-size:17px }
+  .home-grid { min-height:340px }
+  .progress-body .ring { width:min(37%,130px) }
+  .exam-count strong { font-size:45px }
+  .compact li { min-height:42px; padding:7px 0 }
+  .progress-panel, .exam-panel { padding-block:11px }
+  .site-footer { min-height:46px }
+}
+/* 横屏按视口高度限制图环，竖屏平板将进度与考试并排置于清单下。 */
+@media (min-width:1041px) and (min-height:741px) {
+  .progress-body .ring { max-width:16.2vh }
+  .hero { height:clamp(243px,min(24.2vw,38.6vh),425px) }
+  .home-grid { min-height:clamp(340px,min(27vw,47vh),495px) }
+}
+@media (min-width:1041px) and (max-aspect-ratio:3/2) {
+  .home-grid { max-height:595px }
+}
+@media (min-width:1041px) and (min-aspect-ratio:5/3) {
+  :root { --gap:clamp(14px,2vh,22px); --pad:clamp(18px,2.45vh,28px) }
+  .hero { height:35vh; min-height:206px; max-height:435px }
+  .progress-panel, .exam-panel { padding-block:clamp(10px,1.3vh,16px) }
+  .progress-body .ring { max-width:16.4vh }
+  .home-grid { min-height:340px }
+  .site-footer { min-height:6vh }
+  .today-panel { padding-block:1.8vh }
+}
+@media (min-width:761px) and (max-width:1040px) and (orientation:portrait) {
+  .home-grid { grid-template-columns:1fr; grid-template-rows:1fr auto; max-height:780px }
+  .home-side { grid-template-columns:1fr 1fr; grid-template-rows:auto }
+  .progress-panel, .exam-panel { padding:20px }
+  .progress-body .ring { max-width:150px }
+  .hero { height:260px }
+  .compact li { padding:16px 0 }
+  .compact .task-title { font-size:18px }
+}
